@@ -2,7 +2,7 @@
 
 Repositori ini berisi proyek analisis data mining dan dashboard interaktif untuk memprediksi jenis kanker berdasarkan riwayat kesehatan dan gaya hidup pasien menggunakan model **Random Forest Classifier** dan **K-Means Clustering**.
 
----
+--
 
 ## 📊 Hasil Exploratory Data Analysis (EDA) & Data Mining
 
